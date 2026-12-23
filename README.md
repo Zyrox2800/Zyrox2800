@@ -6,6 +6,7 @@ I'm an aspiring software engineer interested in algorithms, automation, web deve
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
+| [BeamLab](https://github.com/Zyrox2800/beamlab) | Finite-element beam bending simulator with a custom banded Cholesky solver, analytical verification and mesh convergence experiments. | Python, JavaScript, numerical methods |
 | [RouteLab](https://github.com/Zyrox2800/routelab) | Interactive weighted-grid pathfinding, visualising BFS, Dijkstra and A* with reproducible performance benchmarks. | Python, JavaScript |
 | [Chrome Time Tracker](https://github.com/Zyrox2800/chrome-time-tracker) | Browser productivity extension with persistent tracking, goals and local CSV/JSON exports. | JavaScript, Manifest V3 |
 | [Playlist Maker](https://github.com/Zyrox2800/playlist-maker) | Generates M3U8 playlists from local music using intelligent matching and incremental caching. | PowerShell |
