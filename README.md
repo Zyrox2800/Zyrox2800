@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Bawin
 
-<!--
-**Zyrox2800/Zyrox2800** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring software engineer interested in algorithms, automation, web development and artificial intelligence. I use this profile to build, test and document practical software projects.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [RouteLab](https://github.com/Zyrox2800/routelab) | Interactive weighted-grid pathfinding, visualising BFS, Dijkstra and A* with reproducible performance benchmarks. | Python, JavaScript |
+| [Chrome Time Tracker](https://github.com/Zyrox2800/chrome-time-tracker) | Browser productivity extension with persistent tracking, goals and local CSV/JSON exports. | JavaScript, Manifest V3 |
+| [Playlist Maker](https://github.com/Zyrox2800/playlist-maker) | Generates M3U8 playlists from local music using intelligent matching and incremental caching. | PowerShell |
+| [Valentine's Website](https://github.com/Zyrox2800/valentines_web) | Customisable interactive web experience with quizzes, animation and a date planner. | HTML, CSS, JavaScript |
+
+## Development interests
+
+- Data structures, algorithms and mathematical problem-solving
+- Software engineering and testing
+- Automation and practical developer tools
+- Artificial intelligence and machine learning
+- Frontend and backend development
+
+## Engineering approach
+
+I value reproducible results, clear documentation, automated testing and maintainable software. These projects include AI-assisted development; I aim to understand, test and extend the implementations as I learn.
+
+Explore the repositories for installation instructions, architecture notes and test results.
